@@ -1,0 +1,10 @@
+{
+    "id": "jp_crs",
+    "apiVersion": 1,
+    "version": "0.1.0",
+    "kind": "crs",
+    "name": { "ja_JP": "日本の測地系", "en_US": "Japanese coordinate systems" },
+    "bbox": [122, 20, 154, 46],
+    "license": "Apache-2.0",
+    "maintainers": [{ "name": "Tasuku Kazama", "github": "tasukaz" }]
+}

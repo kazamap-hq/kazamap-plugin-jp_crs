@@ -1,0 +1,112 @@
+{
+  "pack": "jp_crs",
+  "srid": {
+    "srids": 65,
+    "candidates": 43,
+    "hints": [
+      {
+        "text": "tokyo_9kei.csv",
+        "zones": [
+          9
+        ],
+        "datum": null
+      },
+      {
+        "text": "平面直角座標系第IX系（JGD2011）",
+        "zones": [
+          9
+        ],
+        "datum": "jgd2011"
+      },
+      {
+        "text": "JGD2000 / Japan Plane Rectangular CS IX",
+        "zones": [],
+        "datum": "jgd2000"
+      },
+      {
+        "text": "PROJCS[\"JGD_2011_Japan_Zone_9\"]",
+        "zones": [
+          9
+        ],
+        "datum": "jgd2011"
+      },
+      {
+        "text": "旧日本測地系 2系",
+        "zones": [
+          2
+        ],
+        "datum": "tokyo"
+      },
+      {
+        "text": "zone_12.shp",
+        "zones": [
+          12
+        ],
+        "datum": null
+      },
+      {
+        "text": "plain.csv",
+        "zones": [],
+        "datum": null
+      }
+    ],
+    "points": [
+      {
+        "srid": 6677,
+        "x": -5000,
+        "y": -35000,
+        "lon": 139.778092,
+        "lat": 35.684516,
+        "inBBox": true
+      },
+      {
+        "srid": 6669,
+        "x": -100000,
+        "y": 0,
+        "lon": 128.42992,
+        "lat": 32.995414,
+        "inBBox": true
+      },
+      {
+        "srid": 6668,
+        "x": 139.767,
+        "y": 35.681,
+        "lon": 139.767,
+        "lat": 35.681,
+        "inBBox": true
+      },
+      {
+        "srid": 4612,
+        "x": 139.767,
+        "y": 35.681,
+        "lon": 139.767,
+        "lat": 35.681,
+        "inBBox": true
+      },
+      {
+        "srid": 4301,
+        "x": 139.77,
+        "y": 35.678,
+        "lon": 139.766766,
+        "lat": 35.681239,
+        "inBBox": true
+      },
+      {
+        "srid": 30169,
+        "x": -5000,
+        "y": -35000,
+        "lon": 139.774851,
+        "lat": 35.687721,
+        "inBBox": true
+      },
+      {
+        "srid": 6691,
+        "x": 388000,
+        "y": 3950000,
+        "lon": 139.762213,
+        "lat": 35.687551,
+        "inBBox": true
+      }
+    ]
+  }
+}
